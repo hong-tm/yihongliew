@@ -213,6 +213,7 @@ packages:
 
   'backend@file:':
     resolution: {directory: '', type: directory}
+    engines: {node: '>=20'}
 
   defu@6.1.7:
     resolution: {integrity: sha512-7z22QmUWiQ/2d0KkdYmANbRUVABpZ9SNYyH5vx6PZ+nE5bcC0l7uFvEfHlyld/HcGBFTL536ClDt3DEcSlEJAQ==}
